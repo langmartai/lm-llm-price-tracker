@@ -1,6 +1,6 @@
 # LLM API price radar — cross-vendor list & promotion prices
 
-> Generated `2026-12-25T10:45:53.750Z` · **774 models** across **17 price sources** · 53 models with an active promo/off-peak price · unit: **USD per 1M tokens** (CNY→USD @ 0.14) · blended = (3×input + 1×output)/4
+> Generated `2026-12-26T10:15:32.853Z` · **776 models** across **17 price sources** · 53 models with an active promo/off-peak price · unit: **USD per 1M tokens** (CNY→USD @ 0.14) · blended = (3×input + 1×output)/4
 > Regenerate: `node scripts/collect.js` · data: [`data/prices.json`](data/prices.json) · sources: [`sources/providers.json`](sources/providers.json)
 
 ## Cheapest right now, by category
@@ -118,9 +118,9 @@
 | volcengine-ark | [Ark Coding Plan Lite first month ¥9.9](https://codepick.dev/en/guides/china-coding-api-roundup-2026/) | limited-time | CNY 9.9 (was 40)/month | Coding Plan Lite ¥40/mo, first month ¥9.9 (daily flash sale); Agent Plan = multimodal + Harness bundle. | open | web-research |
 | zai | [GLM Coding Plan Pro annual 30% off](https://codepick.dev/en/guides/china-coding-api-roundup-2026/) | limited-time | CNY 104 (was 149)/month | Coding Plan Pro ¥149/mo, ¥104/mo on annual billing; plans from ¥49/mo. | open | web-research |
 | minimax | [MiniMax Token Plan from ¥29/mo](https://codepick.dev/en/guides/china-coding-api-roundup-2026/) | subscription | CNY 29/month | Full-modal bundle (text + audio + video) from ¥29/mo. | open | web-research |
+| google | [Gemini API free tier](https://ai.google.dev/gemini-api/docs/pricing) | free-tier | — | Rate-limited free tier for prototyping on Flash/Flash-Lite models. | open | web-research |
 | deepseek | [Off-peak discount window](https://codersera.com/blog/deepseek-v4-pro-permanent-price-cut-may-2026/) | off-peak | — | Reduced rates 16:30-00:30 UTC daily; V4-Pro ~$0.66/$1.98 off-peak vs $1.32/$3.96 peak per 1M since 2026-08-16. | open | web-research |
 | deepseek | [New-account free token grant](https://www.nxcode.io/resources/news/deepseek-api-pricing-complete-guide-2026) | free-tier | — | Reported 5M free tokens for new API accounts (verify in console). | open | web-research |
-| google | [Gemini API free tier](https://ai.google.dev/gemini-api/docs/pricing) | free-tier | — | Rate-limited free tier for prototyping on Flash/Flash-Lite models. | open | web-research |
 
 ## Same model, different sellers (cross-vendor spread)
 
@@ -128,7 +128,7 @@ Models offered by 2+ price sources, sorted by price spread between the cheapest 
 
 | Vendor | Model | Cheapest seller | Spread | Sellers (blended $/1M, in/out) |
 |---|---|---|---:|---|
-| deepseek | `deepseek-flash` | openrouter | 743% | openrouter **$0.062** ($0.013/$0.210) · litellm **$0.525** ($0.300/$1.20) |
+| deepseek | `deepseek-flash` | openrouter | 1213% | openrouter **$0.040** ($0.020/$0.100) · litellm **$0.525** ($0.300/$1.20) |
 | deepseek | `deepseek-v4-flash` | openrouter | 267% | openrouter **$0.090** ($0.060/$0.180) · deepseek **$0.330** ($0.220/$0.660, promo) |
 | mistral | `mistral-large` | mistral | 180% | mistral **$0.375** ($0.250/$0.750, promo) · openrouter **$0.750** ($0.500/$1.50) · litellm **$1.05** ($0.700/$2.10) |
 | zai | `glm-4-5-air` | zai | 176% | zai **$0.154** ($0.112/$0.280) · litellm **$0.425** ($0.200/$1.10) · openrouter **$0.425** ($0.200/$1.10) |
@@ -194,12 +194,12 @@ Models offered by 2+ price sources, sorted by price spread between the cheapest 
 
 | Provider | Kind | Region | Site | Pricing page | OpenAI-compatible base URL | Automation | Login needed | Models | Last collected | Status |
 |---|---|---|---|---|---|---|---|---:|---|---|
-| **OpenRouter** (`openrouter`) | aggregator | global | [openrouter.ai](https://openrouter.ai) | [pricing](https://openrouter.ai/models) | `https://openrouter.ai/api/v1` | `direct-api` | no | 386 | 2026-12-25 10:45 | ok |
-| **LiteLLM price registry** (`litellm`) | aggregator | global | [github.com](https://github.com/BerriAI/litellm) | [pricing](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | — | `direct-api` | no | 223 | 2026-12-25 10:45 | ok |
+| **OpenRouter** (`openrouter`) | aggregator | global | [openrouter.ai](https://openrouter.ai) | [pricing](https://openrouter.ai/models) | `https://openrouter.ai/api/v1` | `direct-api` | no | 388 | 2026-12-26 10:15 | ok |
+| **LiteLLM price registry** (`litellm`) | aggregator | global | [github.com](https://github.com/BerriAI/litellm) | [pricing](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | — | `direct-api` | no | 223 | 2026-12-26 10:15 | ok |
 | **OpenAI** (`openai`) | vendor | global | [openai.com](https://openai.com) | [pricing](https://openai.com/api/pricing/) | `https://api.openai.com/v1` | `lm-assist-browser` | no | 4 | — | not run |
 | **Anthropic** (`anthropic`) | vendor | global | [www.anthropic.com](https://www.anthropic.com) | [pricing](https://www.anthropic.com/pricing) | `https://api.anthropic.com/v1` | `lm-assist-browser` | no | 7 | — | not run |
-| **Google Gemini API** (`google`) | vendor | global | [ai.google.dev](https://ai.google.dev) | [pricing](https://ai.google.dev/gemini-api/docs/pricing) | `https://generativelanguage.googleapis.com/v1beta/openai/` | `public-page` | no | 8 | 2026-12-25 10:45 | ok |
-| **DeepSeek** (`deepseek`) | vendor | cn | [platform.deepseek.com](https://platform.deepseek.com) | [pricing](https://api-docs.deepseek.com/quick_start/pricing) | `https://api.deepseek.com/v1` | `public-page` | no | 3 | — | error |
+| **Google Gemini API** (`google`) | vendor | global | [ai.google.dev](https://ai.google.dev) | [pricing](https://ai.google.dev/gemini-api/docs/pricing) | `https://generativelanguage.googleapis.com/v1beta/openai/` | `public-page` | no | 8 | 2026-12-26 10:15 | ok |
+| **DeepSeek** (`deepseek`) | vendor | cn | [platform.deepseek.com](https://platform.deepseek.com) | [pricing](https://api-docs.deepseek.com/quick_start/pricing) | `https://api.deepseek.com/v1` | `public-page` | no | 3 | 2026-12-26 10:15 | ok |
 | **xAI (Grok)** (`xai`) | vendor | global | [x.ai](https://x.ai) | [pricing](https://docs.x.ai/docs/models) | `https://api.x.ai/v1` | `lm-assist-browser` | no | 4 | — | not run |
 | **Mistral AI** (`mistral`) | vendor | eu | [mistral.ai](https://mistral.ai) | [pricing](https://mistral.ai/pricing#api-pricing) | `https://api.mistral.ai/v1` | `lm-assist-browser` | no | 11 | — | not run |
 | **Groq** (`groq`) | inference-host | global | [groq.com](https://groq.com) | [pricing](https://groq.com/pricing) | `https://api.groq.com/openai/v1` | `lm-assist-browser` | no | 4 | — | not run |
@@ -381,7 +381,7 @@ Sorted by effective blended price (promo/off-peak applied when available). Only 
 | openrouter | openai | `gpt-5.2-codex` | 400K | $1.75 | $14.00 | $0.175 | **$4.81** |  | yes | [direct-api](https://openrouter.ai/openai/gpt-5.2-codex) |
 | openrouter | openai | `gpt-5.3-codex` | 400K | $1.75 | $14.00 | $0.175 | **$4.81** |  | yes | [direct-api](https://openrouter.ai/openai/gpt-5.3-codex) |
 
-### Budget (< $1 in) (346)
+### Budget (< $1 in) (348)
 
 | Provider | Vendor | Model | Ctx | Input | Output | Cache read | Blended | Promo | Compat | Source |
 |---|---|---|---:|---:|---:|---:|---:|---|---|---|
@@ -393,6 +393,8 @@ Sorted by effective blended price (promo/off-peak applied when available). Only 
 | openrouter | scaledown | `summarize` | 1M | $0.040 | $0 | — | **$0.030** |  | yes | [direct-api](https://openrouter.ai/scaledown/summarize) |
 | openrouter | scaledown | `toolcall-fast` | 100K | $0.040 | $0 | — | **$0.030** |  | yes | [direct-api](https://openrouter.ai/scaledown/toolcall-fast) |
 | zai | zai | `glm-4-air` (CNY 0.5/0.5) | 128K | $0.035 | $0.035 | — | **$0.035** | batch −50% | yes | [manual](https://open.bigmodel.cn/pricing) |
+| openrouter | deepseek | `deepseek-flash-latest` | 1.05M | $0.020 | $0.100 | $0.018 | **$0.040** |  | yes | [direct-api](https://openrouter.ai/~deepseek/deepseek-flash-latest) |
+| openrouter | deepseek | `deepseek-v4.1-flash-1214` | 1.05M | $0.020 | $0.100 | $0.018 | **$0.040** | batch $0.026/$0.151 | yes | [direct-api](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | openrouter | sao10k | `l3-lunaris-8b` | 8K | $0.040 | $0.050 | — | **$0.043** |  | yes | [direct-api](https://openrouter.ai/sao10k/l3-lunaris-8b) |
 | openrouter | nvidia | `nemotron-3.5-lightning` | 262K | $0.025 | $0.100 | $0.0050 | **$0.044** |  | yes | [direct-api](https://openrouter.ai/nvidia/nemotron-3.5-lightning) |
 | mistral | mistral | `ministral-3b-latest` | — | $0.050 | $0.050 | $0.010 | **$0.050** | batch −50% | yes | [manual](https://mistral.ai/pricing#api-pricing) |
@@ -409,8 +411,6 @@ Sorted by effective blended price (promo/off-peak applied when available). Only 
 | openrouter | tencent-hunyuan | `hy4-flash` | 1.05M | $0.035 | $0.141 | $0.0015 | **$0.061** |  | yes | [direct-api](https://openrouter.ai/tencent/hy4-flash) |
 | openrouter | tencent-hunyuan | `hy4.1-flash` | 1.05M | $0.035 | $0.141 | $0.0015 | **$0.061** |  | yes | [direct-api](https://openrouter.ai/tencent/hy4.1-flash) |
 | openrouter | mistral | `mistral-5-nano` | 1.05M | $0.042 | $0.120 | $0.0050 | **$0.061** |  | yes | [direct-api](https://openrouter.ai/mistralai/mistral-5-nano) |
-| openrouter | deepseek | `deepseek-flash-latest` | 1.05M | $0.013 | $0.210 | $0.0060 | **$0.062** |  | yes | [direct-api](https://openrouter.ai/~deepseek/deepseek-flash-latest) |
-| openrouter | deepseek | `deepseek-v4.1-flash-1214` | 1.05M | $0.013 | $0.210 | $0.0060 | **$0.062** | batch $0.027/$0.159 | yes | [direct-api](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) |
 | openrouter | google | `gemma-3-4b-it` | 131K | $0.050 | $0.100 | — | **$0.063** |  | yes | [direct-api](https://openrouter.ai/google/gemma-3-4b-it) |
 | openrouter | alibaba-modelstudio | `qwen4-35b-a3b:tee` | 1.05M | $0.029 | $0.175 | $0.0014 | **$0.066** |  | yes | [direct-api](https://openrouter.ai/qwen/qwen4-35b-a3b:tee) |
 | openrouter | cohere | `command-r7b-12-2024` | 128K | $0.037 | $0.150 | — | **$0.066** |  | yes | [direct-api](https://openrouter.ai/cohere/command-r7b-12-2024) |
@@ -419,13 +419,13 @@ Sorted by effective blended price (promo/off-peak applied when available). Only 
 | openrouter | google | `gemma-3-12b-it` | 131K | $0.050 | $0.150 | — | **$0.075** |  | yes | [direct-api](https://openrouter.ai/google/gemma-3-12b-it) |
 | together | together | `gemma-3n-e4b-instruct` | — | $0.060 | $0.120 | — | **$0.075** |  | yes | [manual](https://www.together.ai/pricing) |
 | openrouter | tencent-hunyuan | `hy-mt2-1.8b` | 8K | $0.044 | $0.177 | — | **$0.077** |  | yes | [direct-api](https://openrouter.ai/tencent/hy-mt2-1.8b) |
-| openrouter | google | `gemma-4-31b-it` | 262K | $0.069 | $0.115 | $0.034 | **$0.081** |  | yes | [direct-api](https://openrouter.ai/google/gemma-4-31b-it) |
+| openrouter | google | `gemma-4-31b-it` | 262K | $0.069 | $0.116 | $0.034 | **$0.081** |  | yes | [direct-api](https://openrouter.ai/google/gemma-4-31b-it) |
 | openrouter | ibm-granite | `granite-4.2-8b` | 131K | $0.060 | $0.150 | $0.015 | **$0.083** |  | yes | [direct-api](https://openrouter.ai/ibm-granite/granite-4.2-8b) |
+| openrouter | google | `gemma-4-26b-a4b-it` | 262K | $0.056 | $0.169 | $0.028 | **$0.084** |  | yes | [direct-api](https://openrouter.ai/google/gemma-4-26b-a4b-it) |
 | fireworks | fireworks | `nvidia-nemotron-3.5-lightning-30b-a3b` | — | $0.050 | $0.200 | $0.010 | **$0.087** |  | yes | [manual](https://docs.fireworks.ai/serverless/pricing) |
 | mistral | mistral | `voxtral-small-latest` | — | $0.050 | $0.200 | — | **$0.087** | batch −50% | yes | [manual](https://mistral.ai/pricing#api-pricing) |
 | openrouter | gryphe | `mythomax-l2-13b` | 4K | $0.080 | $0.110 | — | **$0.087** |  | yes | [direct-api](https://openrouter.ai/gryphe/mythomax-l2-13b) |
-| openrouter | microsoft | `phi-4` | 16K | $0.070 | $0.140 | — | **$0.087** |  | yes | [direct-api](https://openrouter.ai/microsoft/phi-4) |
-| … | | 306 more | | | | | | | | |
+| … | | 308 more | | | | | | | | |
 
 ### Vision / multimodal (21)
 
@@ -497,10 +497,10 @@ Sorted by effective blended price (promo/off-peak applied when available). Only 
 
 | Source | Method | Status | Rows | Note |
 |---|---|---|---:|---|
-| openrouter | direct-api | ok | 386 |  |
+| openrouter | direct-api | ok | 388 |  |
 | litellm | direct-api | ok | 235 |  |
 | google | public-page | ok | 0 |  |
-| deepseek | public-page | error | — | HTTP 522 Connection Timeout with Origin Server for https://api-docs.deepseek.com/quick_start/pricing |
+| deepseek | public-page | ok | 1 |  |
 | manual:browser-2026-08-26-b.json | manual | ok | 137 |  |
 | manual:browser-2026-08-26.json | manual | ok | 25 |  |
 | manual:seed-2026-08-web-research.json | manual | ok | 19 |  |
